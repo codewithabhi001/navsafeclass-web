@@ -9,7 +9,7 @@ import { SERVICE_DISCIPLINES } from "@/data/navsafe";
 export const metadata: Metadata = {
   title: "Services",
   description:
-    "Explore NavSafe Classification & Survey services: Ship Classification, Statutory Certification, Component Certification, and Maritime Training across India.",
+    "Explore NavSafe Classification & Survey services: Ship Classification, Statutory Certification, Component Certification, and Maritime Training worldwide.",
 };
 
 const DISCIPLINE_ICONS: Record<string, React.ReactNode> = {
@@ -23,7 +23,7 @@ const VESSEL_SEGMENTS = [
   {
     type: "Bulk Carriers & Coastal Cargo",
     focus:
-      "Close-up hold frame surveys, hatch cover weathertightness, and ultrasonic thickness gauging across Indian coastal and deep-sea trades.",
+      "Close-up hold frame surveys, hatch cover weathertightness, and ultrasonic thickness gauging across coastal and international deep-sea trades.",
   },
   {
     type: "Oil, Chemical & Product Tankers",
@@ -38,7 +38,7 @@ const VESSEL_SEGMENTS = [
   {
     type: "Offshore Support, AHTS & Harbour Tugs",
     focus:
-      "Dynamic positioning FMEA audits, towing winch braking tests, and stability assessments for Indian offshore fields.",
+      "Dynamic positioning FMEA audits, towing winch braking tests, and stability assessments for offshore operations.",
   },
 ];
 
@@ -71,7 +71,7 @@ export default function ServicesPage() {
               </p>
               <p className="mt-4 text-base leading-relaxed text-[#526174]">
                 Coordinated from our registered headquarters (13 London Wall,
-                London 5PD, UK) across international and coastal ports, our teams
+                London 5PD, UK) across international fleets, our teams
                 maintain consistent, transparent survey documentation throughout
                 every trading route.
               </p>

@@ -32,7 +32,7 @@ export default function TrainingPage() {
             <p className="mt-4 text-base leading-relaxed text-[#526174]">
               Effective regulatory compliance depends on capable personnel
               ashore and onboard. Conducted by the NavSafe Maritime Training
-              Faculty in Mumbai, Chennai, and Kochi, our programs translate IMO
+              Faculty from London HQ, our programs translate IMO
               conventions into repeatable operational practices.
             </p>
             <p className="mt-3 text-base leading-relaxed text-[#526174]">

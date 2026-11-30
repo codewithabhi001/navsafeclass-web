@@ -69,7 +69,7 @@ export const HERO_SLIDES = [
     eyebrow: "Statutory Audits & Component Approval",
     title: "Delegated Statutory & Flag State Compliance Without Compromise.",
     subtitle:
-      "Comprehensive convention certification, ISM and ISPS management system audits, and marine component approvals anchored from London across international and coastal ports.",
+      "Comprehensive convention certification, ISM and ISPS management system audits, and marine component approvals anchored from London across international ports.",
     image: "/images/hero-vessel-ocean.jpg",
     imageAlt: "Deep-sea container vessel underway verified under NavSafe statutory standards",
     primaryCta: { label: "Our Statutory Services", href: "/statutory" },
@@ -89,7 +89,7 @@ export const HERO_SLIDES = [
   {
     id: "ocean-class",
     eyebrow: "Independent Maritime Classification Society",
-    title: "Technical Rigor Across Every Global & Coastal Voyage.",
+    title: "Technical Rigor Across Every Global Voyage.",
     subtitle:
       "Headquartered at 13 London Wall, London 5PD, UK, NavSafe Classification & Survey establishes and verifies hull, machinery, and statutory safety standards throughout vessel life.",
     image: "/images/hero-vessel-ocean.jpg",
@@ -120,8 +120,8 @@ export const HERO_ASSURANCE_CARDS = [
   },
   {
     id: "coverage",
-    title: "Global & Port Coverage",
-    summary: "Headquartered at 13 London Wall, London 5PD, UK with coastal port support.",
+    title: "London Global Headquarters",
+    summary: "Headquartered at 13 London Wall, London 5PD, UK supporting international fleets.",
     href: "/contact",
   },
 ];
@@ -143,9 +143,9 @@ export const CORE_PILLARS = [
   },
   {
     id: "network",
-    title: "London HQ & Port Stations",
+    title: "London Global Headquarters",
     summary:
-      "Headquartered at 13 London Wall, London 5PD, UK with coordinated marine survey desks supporting vessel attendance at berth or dry dock.",
+      "Headquartered at 13 London Wall, London 5PD, UK, coordinating classification and statutory attendance for vessel operations worldwide.",
     href: "/contact",
   },
 ];
@@ -198,7 +198,7 @@ export const ABOUT_ACCORDION_ITEMS = [
     lead: "As an independent classification and survey organization, NavSafe operates free from shipowner, builder, or underwriter commercial conflicts.",
     points: [
       "Survey findings and class status determinations are governed strictly by physical condition and documented regulatory compliance.",
-      "Transparent Conditions of Class and timely statutory tracking protect seafarers and marine ecosystems across coastal and ocean routes.",
+      "Transparent Conditions of Class and timely statutory tracking protect seafarers and marine ecosystems across international maritime routes.",
       "Every surveyor is bound by a strict Code of Technical Independence and impartial reporting governance.",
     ],
   },
@@ -297,7 +297,7 @@ export const SURVEY_CATEGORIES = [
     id: "advisory",
     title: "Pre-Purchase & Condition Surveys",
     summary:
-      "Objective condition evaluations requested by shipowners, Indian maritime financiers, or insurers prior to acquisition or chartering.",
+      "Objective condition evaluations requested by shipowners, maritime financiers, or insurers prior to acquisition or chartering.",
     details: [
       "Physical evaluation of hull coatings, cargo handling gear, navigation bridge equipment, and engine logs.",
       "Review of open statutory observations and upcoming dry-dock maintenance forecasts.",
@@ -361,7 +361,7 @@ export const COMPONENT_CERTIFICATION_PILLARS = [
   {
     title: "Factory & Works Approval Audits",
     description:
-      "Initial qualification and periodic surveillance audits of Indian and international foundries, steel mills, valve manufacturers, and marine equipment plants.",
+      "Initial qualification and periodic surveillance audits of UK and international foundries, steel mills, valve manufacturers, and marine equipment plants.",
     standards: ["ISO 9001 Alignment", "NavSafe Material Rules", "Traceability Audits"],
   },
   {
@@ -420,10 +420,10 @@ export const TRAINING_COURSES = [
   {
     id: "ism-training",
     duration: "2 Days · Applied",
-    format: "Fleet Workshop (Mumbai / Chennai / Kochi)",
+    format: "Fleet Workshop (London HQ / Virtual)",
     title: "ISM Code Implementation & Shore-Ship Governance",
     summary:
-      "Operational workshop focused on maintaining resilient Safety Management Systems ready for Port State Control, Indian coastal authority inspections, and emergency contingencies.",
+      "Operational workshop focused on maintaining resilient Safety Management Systems ready for Port State Control inspections, flag state audits, and emergency contingencies.",
     objectives: [
       "Establish clear lines of authority and reporting between shipboard command and shore offices.",
       "Structure emergency preparedness drills, hazardous occurrence reporting, and near-miss analysis.",
@@ -452,7 +452,7 @@ export const TRAINING_COURSES = [
     ],
     audience: [
       "Company Security Officers (CSO) and Deputy CSOs",
-      "Ship Security Officers (SSO) across coastal and deep-sea vessels",
+      "Ship Security Officers (SSO) across commercial and deep-sea vessels",
       "Port Facility Security Personnel & Operations Staff",
       "Fleet Compliance & Risk Specialists",
     ],
@@ -474,54 +474,9 @@ export const REGIONAL_DESKS: RegionalDesk[] = [
     id: "london",
     region: "Global Headquarters (United Kingdom)",
     city: "London",
-    role: "13 London Wall, London 5PD, UK · Central Governance & Statutory Desk",
+    role: "13 London Wall, London 5PD, UK · Central Governance, Technical & Statutory Desk",
     email: "info@navsafeclass.com",
     timezone: "GMT / BST (UTC+0)",
     coordinates: "13 London Wall, London 5PD, UK",
-  },
-  {
-    id: "mumbai",
-    region: "West Coast Port Desk",
-    city: "Mumbai",
-    role: "Plan Appraisal & West Coast Survey Coordination",
-    email: "info@navsafeclass.com",
-    timezone: "IST (UTC+5:30)",
-    coordinates: "18.9369° N, 72.8404° E",
-  },
-  {
-    id: "kandla",
-    region: "Kandla & Mundra Survey Station",
-    city: "Kandla",
-    role: "Tanker, Bulk Terminal & Dry-Dock Survey Station",
-    email: "info@navsafeclass.com",
-    timezone: "IST (UTC+5:30)",
-    coordinates: "23.0258° N, 70.2194° E",
-  },
-  {
-    id: "chennai",
-    region: "East Coast Port Desk",
-    city: "Chennai",
-    role: "Port Survey, Statutory Audit & Container Desk",
-    email: "info@navsafeclass.com",
-    timezone: "IST (UTC+5:30)",
-    coordinates: "13.0928° N, 80.2921° E",
-  },
-  {
-    id: "kochi",
-    region: "Southern Coast Station",
-    city: "Kochi",
-    role: "Shipyard Newbuilding, Dry-Dock & Offshore Survey Station",
-    email: "info@navsafeclass.com",
-    timezone: "IST (UTC+5:30)",
-    coordinates: "9.9564° N, 76.2691° E",
-  },
-  {
-    id: "visakhapatnam",
-    region: "Bay of Bengal Station",
-    city: "Visakhapatnam",
-    role: "Shipyard & Component Certification Desk",
-    email: "info@navsafeclass.com",
-    timezone: "IST (UTC+5:30)",
-    coordinates: "17.6868° N, 83.2837° E",
   },
 ];

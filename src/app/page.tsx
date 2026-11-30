@@ -216,8 +216,8 @@ export default function HomePage() {
                 Need Surveyor Attendance or Plan Approval?
               </h2>
               <p className="mt-1 text-sm text-[#526174]">
-                Coordinate directly with our London HQ ({BRAND.hqAddress}) or
-                coastal survey stations.
+                Coordinate directly with our London Global Headquarters ({BRAND.hqAddress})
+                for survey attendance and technical approvals.
               </p>
             </div>
             <div className="flex flex-wrap gap-3">

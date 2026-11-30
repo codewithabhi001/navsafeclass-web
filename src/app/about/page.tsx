@@ -8,7 +8,7 @@ import { AboutAccordion } from "@/components/AboutAccordion";
 export const metadata: Metadata = {
   title: "About Us",
   description:
-    "About NavSafe Classification & Survey — headquartered in Mumbai, India, delivering independent ship classification rules, statutory surveys, and technical governance.",
+    "About NavSafe Classification & Survey — headquartered in London, United Kingdom, delivering independent ship classification rules, statutory surveys, and technical governance.",
 };
 
 const GOVERNANCE_CARDS = [
@@ -24,8 +24,8 @@ const GOVERNANCE_CARDS = [
   },
   {
     icon: <Globe2 className="h-5 w-5 text-[#0D4D56]" />,
-    title: "Indian Maritime Reach",
-    text: "Surveyors positioned across Mumbai, Kandla, Chennai, Kochi, and Visakhapatnam respond rapidly to port calls.",
+    title: "Global Maritime Reach",
+    text: "Coordinated centrally from our London headquarters, surveyors support fleet port calls and dry-dock inspections worldwide.",
   },
   {
     icon: <Award className="h-5 w-5 text-[#0D4D56]" />,
@@ -39,7 +39,7 @@ export default function AboutPage() {
     <div>
       <PageHero
         title="About NavSafe Classification & Survey"
-        subtitle="Headquartered in Mumbai, India, NavSafe establishes independent technical standards for vessel strength, machinery safety, and statutory maritime compliance."
+        subtitle="Headquartered in London, United Kingdom, NavSafe establishes independent technical standards for vessel strength, machinery safety, and statutory maritime compliance."
         breadcrumbs={[{ label: "Home", href: "/" }, { label: "About Us" }]}
         image="/images/hero-vessel-ocean.jpg"
         imageAlt="Commercial vessel operating under NavSafe classification standards"

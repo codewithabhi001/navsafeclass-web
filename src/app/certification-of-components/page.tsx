@@ -103,7 +103,7 @@ export default function CertificationOfComponentsPage() {
               </h3>
               <p className="mt-1 text-sm text-slate-300">
                 Submit manufacturing drawings, WPS packages, or FAT schedules to
-                our Mumbai inspection coordinators.
+                our London HQ inspection coordinators.
               </p>
             </div>
             <Link

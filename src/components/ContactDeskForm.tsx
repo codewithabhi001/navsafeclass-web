@@ -12,14 +12,6 @@ import {
 import { REGIONAL_DESKS, BRAND } from "@/data/navsafe";
 import { NavSafeLogo } from "./NavSafeLogo";
 
-const INDIA_PORT_COORDS: Record<string, { x: number; y: number }> = {
-  kandla: { x: 162, y: 120 },
-  mumbai: { x: 196, y: 168 },
-  kochi: { x: 230, y: 245 },
-  chennai: { x: 276, y: 214 },
-  visakhapatnam: { x: 312, y: 174 },
-};
-
 const API_BASE_URL = "/api";
 
 const EMAIL_REGEX = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
@@ -32,7 +24,6 @@ interface ContactErrors {
 }
 
 export function ContactDeskForm() {
-  const [activeDeskId, setActiveDeskId] = useState(REGIONAL_DESKS[0].id);
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
   const [vesselOrCompany, setVesselOrCompany] = useState("");
@@ -43,8 +34,7 @@ export function ContactDeskForm() {
   const [submitError, setSubmitError] = useState<string | null>(null);
   const [submittedRef, setSubmittedRef] = useState<string | null>(null);
 
-  const activeDesk =
-    REGIONAL_DESKS.find((d) => d.id === activeDeskId) ?? REGIONAL_DESKS[0];
+  const activeDesk = REGIONAL_DESKS[0];
 
   const validate = () => {
     const errors: ContactErrors = {};
@@ -116,59 +106,38 @@ export function ContactDeskForm() {
   return (
     <div className="space-y-12">
       <div className="grid gap-8 lg:grid-cols-12">
-        {/* Left: Indian Regional Survey Stations */}
+        {/* Left: Global Headquarters */}
         <div className="space-y-6 lg:col-span-5">
           <div className="rounded-2xl border border-[#DFE4E8] bg-white p-6 shadow-xs sm:p-8">
             <NavSafeLogo variant="dark" compact />
             <h2 className="mt-4 text-2xl font-bold text-[#101D30]">
-              Headquarters &amp; Survey Desks
+              Global Headquarters
             </h2>
             <p className="mt-2 text-sm leading-relaxed text-[#526174]">
               Registered Office: <strong className="text-[#101D30]">{BRAND.hqAddress}</strong>.
-              Select a desk below for vessel attendance, plan appraisal, or statutory support.
+              All vessel classification, plan appraisal, and statutory survey requests are coordinated centrally from our London headquarters.
             </p>
 
-            <div className="mt-5 flex flex-wrap gap-2">
-              {REGIONAL_DESKS.map((desk) => (
-                <button
-                  key={desk.id}
-                  type="button"
-                  onClick={() => setActiveDeskId(desk.id)}
-                  className={`rounded-md border px-3 py-1.5 font-mono text-xs font-semibold transition-colors ${
-                    desk.id === activeDesk.id
-                      ? "border-[#0D4D56] bg-[#101D30] text-white"
-                      : "border-[#DFE4E8] bg-[#F8F9FA] text-[#101D30] hover:border-[#0D4D56]"
-                  }`}
-                >
-                  {desk.city}
-                </button>
-              ))}
-            </div>
-
             <div className="mt-5 rounded-2xl border border-[#DFE4E8] bg-[#F8F9FA] p-5">
-              <div className="flex items-center justify-between">
+              <div className="flex items-center justify-between gap-2">
                 <span className="font-mono text-[11px] font-semibold uppercase tracking-wider text-[#0D4D56]">
                   {activeDesk.region}
                 </span>
-                <span className="font-mono text-[11px] text-[#526174]">
-                  {activeDesk.timezone}
+                <span className="rounded bg-[#101D30] px-2.5 py-0.5 font-mono text-[10px] font-semibold text-[#F2C46D]">
+                  HQ ONLY
                 </span>
               </div>
-              <h3 className="mt-1 text-lg font-bold text-[#101D30]">
-                {activeDesk.city} Survey Desk
+              <h3 className="mt-2 text-lg font-bold text-[#101D30]">
+                {activeDesk.city} Survey &amp; Technical Desk
               </h3>
-              <p className="text-xs font-medium text-[#526174]">
+              <p className="mt-0.5 text-xs font-medium text-[#526174]">
                 {activeDesk.role}
               </p>
 
               <div className="mt-4 space-y-3 border-t border-[#DFE4E8] pt-4 text-sm text-[#526174]">
                 <div className="flex items-start gap-2.5">
                   <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-[#B88628]" />
-                  <span>
-                    {activeDesk.id === "london"
-                      ? BRAND.hqAddress
-                      : `${activeDesk.city} Port Desk · Coordinated via ${BRAND.hqAddress}`}
-                  </span>
+                  <span>{BRAND.hqAddress}</span>
                 </div>
                 <div className="flex items-center gap-2.5">
                   <Mail className="h-4 w-4 shrink-0 text-[#0D4D56]" />
@@ -383,7 +352,7 @@ export function ContactDeskForm() {
                         setFieldErrors((p) => ({ ...p, message: undefined }));
                       }
                     }}
-                    placeholder="Provide Indian port of attendance, vessel ETA/ETD, survey scope, or certificate inquiry details..."
+                    placeholder="Provide port of attendance, vessel ETA/ETD, survey scope, or certificate inquiry details..."
                     className={`mt-1.5 w-full rounded-lg border bg-[#F8F9FA] px-4 py-3 text-sm text-[#101D30] placeholder:text-[#526174] focus:bg-white focus:outline-none ${
                       fieldErrors.message
                         ? "border-red-400 focus:border-red-500"
@@ -411,108 +380,32 @@ export function ContactDeskForm() {
         </div>
       </div>
 
-      {/* Indian Coastline & Port Network Chart */}
-      <div className="overflow-hidden rounded-2xl border border-[#0D4D56] bg-[#032233] text-white">
-        <div className="grid items-center lg:grid-cols-12">
-          <div className="p-6 sm:p-8 lg:col-span-5">
+      {/* Global Headquarters Direct Band */}
+      <div className="overflow-hidden rounded-2xl border border-[#0D4D56] bg-[#032233] p-6 text-white sm:p-8">
+        <div className="flex flex-col justify-between gap-6 md:flex-row md:items-center">
+          <div>
             <div className="inline-flex items-center gap-2 font-mono text-xs font-semibold uppercase tracking-[0.14em] text-[#F2C46D]">
               <Compass className="h-4 w-4 text-[#F2C46D]" />
-              <span>UK HQ &amp; MARITIME SURVEY NETWORK</span>
+              <span>UK GLOBAL HEADQUARTERS</span>
             </div>
             <h3 className="mt-2 text-2xl font-bold">
               {activeDesk.city} · {activeDesk.region}
             </h3>
-            <p className="mt-2 font-mono text-xs text-[#F2C46D]">
+            <p className="mt-1.5 font-mono text-xs text-[#F2C46D]">
               {activeDesk.coordinates} · {activeDesk.timezone}
             </p>
-            <p className="mt-3 text-sm leading-relaxed text-slate-300">
+            <p className="mt-2.5 max-w-2xl text-sm leading-relaxed text-slate-300">
               {activeDesk.role}
             </p>
-            <div className="mt-6">
-              <a
-                href={`mailto:${BRAND.email}`}
-                className="inline-flex items-center gap-2 rounded-md bg-[#0D4D56] px-4 py-2.5 text-xs font-semibold text-white transition-colors hover:bg-[#083B43]"
-              >
-                <Mail className="h-3.5 w-3.5" />
-                <span>Email: {BRAND.email}</span>
-              </a>
-            </div>
           </div>
-
-          <div className="border-t border-white/10 p-4 sm:p-6 lg:col-span-7 lg:border-l lg:border-t-0">
-            <svg
-              viewBox="0 0 520 280"
-              className="h-auto w-full"
-              fill="none"
-              xmlns="http://www.w3.org/2000/svg"
-              aria-label="NavSafe Indian coastal port station network map"
+          <div className="flex flex-wrap gap-3">
+            <a
+              href={`mailto:${BRAND.email}`}
+              className="inline-flex items-center gap-2 rounded-md bg-[#0D4D56] px-5 py-3 text-xs font-semibold text-white transition-colors hover:bg-[#083B43]"
             >
-              <path
-                d="M170 40 L295 36 L340 85 L370 120 L318 168 L280 212 L252 260 L226 248 L206 205 L192 162 L152 128 L166 104 L158 75 Z"
-                fill="rgba(255,255,255,0.06)"
-                stroke="rgba(255,255,255,0.2)"
-                strokeWidth="1.4"
-              />
-              <path
-                d="M162 120 Q176 146 196 168 Q208 212 230 245 Q255 262 276 214 Q298 192 312 174"
-                stroke="#083B43"
-                strokeWidth="1.6"
-                strokeDasharray="4 4"
-              />
-              <text x="64" y="210" fill="rgba(148,163,184,0.45)" fontSize="10" fontFamily="monospace">
-                ARABIAN SEA
-              </text>
-              <text x="355" y="210" fill="rgba(148,163,184,0.45)" fontSize="10" fontFamily="monospace">
-                BAY OF BENGAL
-              </text>
-
-              {REGIONAL_DESKS.filter((desk) => Boolean(INDIA_PORT_COORDS[desk.id])).map((desk) => {
-                const pos = INDIA_PORT_COORDS[desk.id];
-                const isSelected = desk.id === activeDesk.id;
-                const labelOnLeft =
-                  desk.id === "kandla" ||
-                  desk.id === "mumbai" ||
-                  desk.id === "kochi";
-                return (
-                  <g
-                    key={desk.id}
-                    onClick={() => setActiveDeskId(desk.id)}
-                    className="cursor-pointer"
-                  >
-                    {isSelected && (
-                      <circle
-                        cx={pos.x}
-                        cy={pos.y}
-                        r="14"
-                        stroke="#F2C46D"
-                        strokeWidth="1.2"
-                        strokeDasharray="2 2"
-                        fill="rgba(226,194,107,0.14)"
-                      />
-                    )}
-                    <circle
-                      cx={pos.x}
-                      cy={pos.y}
-                      r={isSelected ? 6 : 4.5}
-                      fill={isSelected ? "#F2C46D" : "#083B43"}
-                      stroke="#032233"
-                      strokeWidth="1.5"
-                    />
-                    <text
-                      x={labelOnLeft ? pos.x - 10 : pos.x + 10}
-                      y={pos.y + 4}
-                      textAnchor={labelOnLeft ? "end" : "start"}
-                      fill={isSelected ? "#ffffff" : "#cbd5e1"}
-                      fontSize="10"
-                      fontFamily="monospace"
-                      fontWeight={isSelected ? "bold" : "normal"}
-                    >
-                      {desk.city.toUpperCase()}
-                    </text>
-                  </g>
-                );
-              })}
-            </svg>
+              <Mail className="h-4 w-4 text-[#F2C46D]" />
+              <span>Email: {BRAND.email}</span>
+            </a>
           </div>
         </div>
       </div>

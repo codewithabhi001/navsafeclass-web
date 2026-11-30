@@ -43,7 +43,7 @@ export function SiteFooter() {
             <p className="mt-4 max-w-md text-sm leading-relaxed text-slate-300">
               An independent maritime classification and survey society dedicated
               to vessel safety, structural integrity, and statutory compliance
-              across UK, Indian, and ocean-going fleets.
+              across UK and international ocean-going fleets.
             </p>
 
             <div className="mt-6 space-y-2.5 border-t border-white/10 pt-5 text-xs text-slate-200">
