@@ -2,13 +2,19 @@
 
 import React from "react";
 import Link from "next/link";
+import { useLenis } from "lenis/react";
 import { ArrowUp, Mail, MapPin, ShieldCheck } from "lucide-react";
 import { BRAND } from "@/data/navsafe";
 import { NavSafeLogo } from "./NavSafeLogo";
 
 export function SiteFooter() {
+  const lenis = useLenis();
   const scrollToTop = () => {
-    window.scrollTo({ top: 0, behavior: "smooth" });
+    if (lenis) {
+      lenis.scrollTo(0, { duration: 1.0 });
+    } else {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
   };
 
   return (
