@@ -12,10 +12,11 @@ export function NavSafeLogo({
   className = "",
 }: NavSafeLogoProps) {
   const isLight = variant === "light";
-  const primaryFill = isLight ? "#FFFFFF" : "#091526";
-  const accentStroke = isLight ? "#E2C26B" : "#0E7C6B";
-  const subText = isLight ? "text-slate-300" : "text-slate-600";
-  const titleText = isLight ? "text-white" : "text-[#091526]";
+  const primaryFill = isLight ? "#FFFFFF" : "#101D30";
+  const innerStroke = isLight ? "#F2C46D" : "#0D4D56";
+  const accentGold = isLight ? "#F2C46D" : "#B88628";
+  const subText = isLight ? "text-slate-300" : "text-[#526174]";
+  const titleText = isLight ? "text-white" : "text-[#101D30]";
 
   return (
     <span className={`inline-flex items-center gap-3 select-none ${className}`}>
@@ -32,11 +33,11 @@ export function NavSafeLogo({
           points="24,3 42,13.5 42,34.5 24,45 6,34.5 6,13.5"
           stroke={primaryFill}
           strokeWidth="2.2"
-          fill={isLight ? "rgba(255,255,255,0.06)" : "rgba(9,21,38,0.04)"}
+          fill={isLight ? "rgba(255,255,255,0.06)" : "rgba(6,43,64,0.04)"}
         />
         <polygon
           points="24,8 37.5,15.8 37.5,32.2 24,40 10.5,32.2 10.5,15.8"
-          stroke={accentStroke}
+          stroke={innerStroke}
           strokeWidth="1.2"
           strokeDasharray="2 2"
         />
@@ -47,10 +48,10 @@ export function NavSafeLogo({
           strokeLinecap="round"
           strokeLinejoin="round"
         />
-        <circle cx="24" cy="12" r="2.3" fill={accentStroke} />
+        <circle cx="24" cy="12" r="2.3" fill={accentGold} />
         <path
           d="M11 33.5C15 31.8 19.5 31.8 24 33.5C28.5 35.2 33 35.2 37 33.5"
-          stroke={accentStroke}
+          stroke={accentGold}
           strokeWidth="1.7"
           strokeLinecap="round"
         />

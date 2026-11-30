@@ -1,35 +1,36 @@
 @import "tailwindcss";
 
 :root {
-  --surface-paper: #f6f8fb;
-  --surface-elevated: #ffffff;
-  --surface-muted: #edf1f7;
-  --ink-primary: #091526;
-  --ink-secondary: #3c4d66;
-  --ink-muted: #667790;
-  --navy-deep: #071222;
-  --navy-mid: #0d1f3a;
-  --navy-slate: #162e52;
-  --accent-teal: #0e7c6b;
-  --accent-teal-bright: #149e88;
-  --accent-brass: #c59b38;
-  --accent-brass-soft: #e2c26b;
-  --line-hairline: #dce3ee;
-  --line-dark: rgba(255, 255, 255, 0.12);
+  --bg-off-white: #f8f9fa;
+  --bg-white: #ffffff;
+  --surface-muted: #f1f4f7;
+  --text-primary: #101d30;
+  --text-secondary: #526174;
+  --bg-hero: #062b40;
+  --bg-header-dark: #032233;
+  --button-primary: #0d4d56;
+  --button-primary-hover: #083b43;
+  --button-accent: #f2c46d;
+  --button-accent-hover: #e4af4d;
+  --accent-gold: #b88628;
+  --border-light: #dfe4e8;
+  --container-width: 1320px;
+  --border-radius: 6px;
 }
 
 @theme inline {
-  --color-background: var(--surface-paper);
-  --color-foreground: var(--ink-primary);
-  --color-navy-deep: var(--navy-deep);
-  --color-navy-mid: var(--navy-mid);
-  --color-navy-slate: var(--navy-slate);
-  --color-teal: var(--accent-teal);
-  --color-teal-bright: var(--accent-teal-bright);
-  --color-brass: var(--accent-brass);
-  --color-brass-soft: var(--accent-brass-soft);
-  --color-hairline: var(--line-hairline);
-  --font-sans: "Plus Jakarta Sans Variable", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --color-background: var(--bg-off-white);
+  --color-foreground: var(--text-primary);
+  --color-navy-deep: var(--bg-hero);
+  --color-navy-dark: var(--bg-header-dark);
+  --color-teal: var(--button-primary);
+  --color-teal-hover: var(--button-primary-hover);
+  --color-brass: var(--button-accent);
+  --color-brass-hover: var(--button-accent-hover);
+  --color-gold: var(--accent-gold);
+  --color-hairline: var(--border-light);
+  --font-heading: "Manrope Variable", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-sans: "Inter Variable", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   --font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
   --font-mono: "JetBrains Mono Variable", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
 }
@@ -39,17 +40,24 @@ html {
 }
 
 body {
-  background-color: var(--surface-paper);
-  color: var(--ink-primary);
+  background-color: var(--bg-off-white);
+  color: var(--text-primary);
   font-family: var(--font-sans);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-heading);
+}
+
 .bg-naval-grid {
   background-image:
-    linear-gradient(to right, rgba(9, 21, 38, 0.04) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(9, 21, 38, 0.04) 1px, transparent 1px);
+    linear-gradient(to right, rgba(6, 43, 64, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(6, 43, 64, 0.04) 1px, transparent 1px);
   background-size: 40px 40px;
 }
 
@@ -67,7 +75,7 @@ body {
   }
   body {
     background: #ffffff !important;
-    color: #091526 !important;
+    color: #101d30 !important;
     -webkit-print-color-adjust: exact;
     print-color-adjust: exact;
   }

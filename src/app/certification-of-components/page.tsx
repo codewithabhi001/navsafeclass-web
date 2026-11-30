@@ -35,9 +35,9 @@ export default function CertificationOfComponentsPage() {
       />
 
       <section className="bg-white py-16 sm:py-20">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-[1320px] px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl">
-            <h2 className="text-3xl font-bold tracking-tight text-[#0f2138] sm:text-4xl">
+            <h2 className="text-3xl font-bold tracking-tight text-[#101D30] sm:text-4xl">
               End-to-End Material &amp; Equipment Traceability
             </h2>
             <p className="mt-4 text-base leading-relaxed text-[#3b4f69]">
@@ -51,9 +51,9 @@ export default function CertificationOfComponentsPage() {
             {INSPECTION_SERVICES.map((item) => (
               <li
                 key={item}
-                className="flex items-start gap-3 rounded-xl border border-[#cfd9e6] bg-[#f3f6fa] p-4 text-sm leading-relaxed text-[#0f2138]"
+                className="flex items-start gap-3 rounded-xl border border-[#cfd9e6] bg-[#F8F9FA] p-4 text-sm leading-relaxed text-[#101D30]"
               >
-                <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#1b4d89]" />
+                <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#0D4D56]" />
                 <span>{item}</span>
               </li>
             ))}
@@ -61,9 +61,9 @@ export default function CertificationOfComponentsPage() {
         </div>
       </section>
 
-      <section className="border-t border-[#cfd9e6] bg-[#f3f6fa] py-16 sm:py-20">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <h2 className="text-3xl font-bold tracking-tight text-[#0f2138]">
+      <section className="border-t border-[#cfd9e6] bg-[#F8F9FA] py-16 sm:py-20">
+        <div className="mx-auto max-w-[1320px] px-4 sm:px-6 lg:px-8">
+          <h2 className="text-3xl font-bold tracking-tight text-[#101D30]">
             Industrial &amp; Marine Component Scopes
           </h2>
 
@@ -74,7 +74,7 @@ export default function CertificationOfComponentsPage() {
                 className="flex flex-col justify-between rounded-xl border border-[#cfd9e6] bg-white p-6"
               >
                 <div>
-                  <h3 className="text-xl font-bold text-[#0f2138]">
+                  <h3 className="text-xl font-bold text-[#101D30]">
                     {pillar.title}
                   </h3>
                   <p className="mt-2.5 text-sm leading-relaxed text-[#3b4f69]">
@@ -86,7 +86,7 @@ export default function CertificationOfComponentsPage() {
                   {pillar.standards.map((std) => (
                     <span
                       key={std}
-                      className="rounded border border-[#cfd9e6] bg-[#f3f6fa] px-2.5 py-1 font-mono text-[11px] font-medium text-[#0f2138]"
+                      className="rounded border border-[#cfd9e6] bg-[#F8F9FA] px-2.5 py-1 font-mono text-[11px] font-medium text-[#101D30]"
                     >
                       {std}
                     </span>
@@ -96,7 +96,7 @@ export default function CertificationOfComponentsPage() {
             ))}
           </div>
 
-          <div className="mt-12 flex flex-col items-start justify-between gap-6 rounded-xl border border-[#1e497a] bg-[#0f2744] p-8 text-white md:flex-row md:items-center">
+          <div className="mt-12 flex flex-col items-start justify-between gap-6 rounded-xl border border-[#0D4D56] bg-[#062B40] p-8 text-white md:flex-row md:items-center">
             <div className="max-w-2xl">
               <h3 className="text-xl font-bold sm:text-2xl">
                 Commission Vendor Surveillance or Works Approval
@@ -108,7 +108,7 @@ export default function CertificationOfComponentsPage() {
             </div>
             <Link
               href="/contact"
-              className="inline-flex shrink-0 items-center gap-2 rounded-md bg-[#1b4d89] px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#2563a6]"
+              className="inline-flex shrink-0 items-center gap-2 rounded-md bg-[#0D4D56] px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#083B43]"
             >
               <span>Request Factory Inspection</span>
               <ArrowUpRight className="h-4 w-4" />

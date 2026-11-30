@@ -13,10 +13,10 @@ export const metadata: Metadata = {
 };
 
 const DISCIPLINE_ICONS: Record<string, React.ReactNode> = {
-  "/classification": <Ship className="h-6 w-6 text-[#1b4d89]" />,
-  "/statutory": <ShieldCheck className="h-6 w-6 text-[#1b4d89]" />,
-  "/certification-of-components": <Wrench className="h-6 w-6 text-[#1b4d89]" />,
-  "/training": <GraduationCap className="h-6 w-6 text-[#1b4d89]" />,
+  "/classification": <Ship className="h-6 w-6 text-[#0D4D56]" />,
+  "/statutory": <ShieldCheck className="h-6 w-6 text-[#0D4D56]" />,
+  "/certification-of-components": <Wrench className="h-6 w-6 text-[#0D4D56]" />,
+  "/training": <GraduationCap className="h-6 w-6 text-[#0D4D56]" />,
 };
 
 const VESSEL_SEGMENTS = [
@@ -54,11 +54,11 @@ export default function ServicesPage() {
       />
 
       <section className="bg-white py-16 sm:py-20">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-[1320px] px-4 sm:px-6 lg:px-8">
           <div className="grid items-center gap-10 lg:grid-cols-12">
             <div className="lg:col-span-6">
               <NavSafeLogo variant="dark" compact />
-              <h2 className="mt-4 text-3xl font-bold tracking-tight text-[#0f2138] sm:text-4xl">
+              <h2 className="mt-4 text-3xl font-bold tracking-tight text-[#101D30] sm:text-4xl">
                 Your Reliable Partner Across Every Vessel Lifecycle
               </h2>
               <p className="mt-4 text-base leading-relaxed text-[#3b4f69]">
@@ -93,32 +93,32 @@ export default function ServicesPage() {
               <Link
                 key={item.slug}
                 href={item.slug}
-                className="group flex flex-col justify-between rounded-xl border border-[#cfd9e6] bg-[#f3f6fa] p-7 transition-all hover:border-[#1b4d89] hover:bg-white hover:shadow-md"
+                className="group flex flex-col justify-between rounded-xl border border-[#cfd9e6] bg-[#F8F9FA] p-7 transition-all hover:border-[#0D4D56] hover:bg-white hover:shadow-md"
               >
                 <div>
                   <div className="flex items-center justify-between">
                     <span className="inline-flex h-11 w-11 items-center justify-center rounded-xl border border-[#cfd9e6] bg-white">
                       {DISCIPLINE_ICONS[item.slug]}
                     </span>
-                    <ArrowUpRight className="h-5 w-5 text-[#5c708a] group-hover:text-[#1b4d89]" />
+                    <ArrowUpRight className="h-5 w-5 text-[#5c708a] group-hover:text-[#0D4D56]" />
                   </div>
-                  <h3 className="mt-5 text-2xl font-bold text-[#0f2138] group-hover:text-[#1b4d89]">
+                  <h3 className="mt-5 text-2xl font-bold text-[#101D30] group-hover:text-[#0D4D56]">
                     {item.title}
                   </h3>
                   <p className="mt-3 text-sm leading-relaxed text-[#3b4f69]">
                     {item.summary}
                   </p>
-                  <ul className="mt-5 space-y-2 border-t border-[#cfd9e6] pt-4 text-xs font-medium text-[#0f2138]">
+                  <ul className="mt-5 space-y-2 border-t border-[#cfd9e6] pt-4 text-xs font-medium text-[#101D30]">
                     {item.highlights.map((bullet) => (
                       <li key={bullet} className="flex items-center gap-2">
-                        <span className="h-1.5 w-1.5 rounded-full bg-[#1b4d89]" />
+                        <span className="h-1.5 w-1.5 rounded-full bg-[#0D4D56]" />
                         <span>{bullet}</span>
                       </li>
                     ))}
                   </ul>
                 </div>
 
-                <div className="mt-6 inline-flex items-center gap-1.5 text-sm font-semibold text-[#1b4d89]">
+                <div className="mt-6 inline-flex items-center gap-1.5 text-sm font-semibold text-[#0D4D56]">
                   <span>View Scope</span>
                   <ArrowUpRight className="h-4 w-4" />
                 </div>
@@ -128,9 +128,9 @@ export default function ServicesPage() {
         </div>
       </section>
 
-      <section className="border-t border-[#cfd9e6] bg-[#f3f6fa] py-16 sm:py-20">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <h2 className="text-3xl font-bold tracking-tight text-[#0f2138]">
+      <section className="border-t border-[#cfd9e6] bg-[#F8F9FA] py-16 sm:py-20">
+        <div className="mx-auto max-w-[1320px] px-4 sm:px-6 lg:px-8">
+          <h2 className="text-3xl font-bold tracking-tight text-[#101D30]">
             Specialized Rules Across Vessel Types
           </h2>
 
@@ -140,7 +140,7 @@ export default function ServicesPage() {
                 key={seg.type}
                 className="rounded-xl border border-[#cfd9e6] bg-white p-6"
               >
-                <h3 className="text-lg font-bold text-[#0f2138]">{seg.type}</h3>
+                <h3 className="text-lg font-bold text-[#101D30]">{seg.type}</h3>
                 <p className="mt-2 text-sm leading-relaxed text-[#3b4f69]">
                   {seg.focus}
                 </p>

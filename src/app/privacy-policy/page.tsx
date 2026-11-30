@@ -46,7 +46,7 @@ const POLICY_SECTIONS = [
     id: "your-rights",
     title: "5. Access, Correction & Contact",
     paragraphs: [
-      `You may request access to, correction of, or deletion of personal contact records held by NavSafe (subject to mandatory maritime statutory record obligations) by writing to our registry desk at Email: ${BRAND.email}.`,
+      `You may request access to, correction of, or deletion of personal contact records held by NavSafe (subject to mandatory maritime statutory record obligations) by writing to our registry desk at Email: ${BRAND.email} or by post to ${BRAND.hqAddress}.`,
     ],
   },
 ];
@@ -62,35 +62,35 @@ export default function PrivacyPolicyPage() {
         breadcrumbs={[{ label: "Home", href: "/" }, { label: "Privacy Policy" }]}
       />
 
-      <section className="bg-[#f6f8fb] py-14 sm:py-16">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <section className="bg-[#F8F9FA] py-14 sm:py-16">
+        <div className="mx-auto max-w-[1320px] px-4 sm:px-6 lg:px-8">
           <div className="grid gap-10 lg:grid-cols-12">
             {/* Sidebar Navigation */}
             <aside className="lg:col-span-4">
-              <div className="sticky top-28 rounded-xl border border-[#dce3ee] bg-white p-6">
-                <div className="font-mono text-xs font-semibold uppercase tracking-wider text-[#0e7c6b]">
+              <div className="sticky top-28 rounded-xl border border-[#DFE4E8] bg-white p-6">
+                <div className="font-mono text-xs font-semibold uppercase tracking-wider text-[#0D4D56]">
                   DOCUMENT OUTLINE
                 </div>
-                <div className="mt-1 font-mono text-[11px] text-[#667790]">
+                <div className="mt-1 font-mono text-[11px] text-[#526174]">
                   Effective Date: November 2026
                 </div>
-                <ul className="mt-4 space-y-2.5 border-t border-[#edf1f7] pt-4 text-sm">
+                <ul className="mt-4 space-y-2.5 border-t border-[#F1F4F7] pt-4 text-sm">
                   {POLICY_SECTIONS.map((sec) => (
                     <li key={sec.id}>
                       <a
                         href={`#${sec.id}`}
-                        className="text-[#3c4d66] transition-colors hover:text-[#0e7c6b]"
+                        className="text-[#526174] transition-colors hover:text-[#0D4D56]"
                       >
                         {sec.title}
                       </a>
                     </li>
                   ))}
                 </ul>
-                <div className="mt-6 border-t border-[#edf1f7] pt-4 text-xs text-[#667790]">
+                <div className="mt-6 border-t border-[#F1F4F7] pt-4 text-xs text-[#526174]">
                   Related:{" "}
                   <Link
                     href="/terms-conditions"
-                    className="font-semibold text-[#0e7c6b] hover:underline"
+                    className="font-semibold text-[#0D4D56] hover:underline"
                   >
                     Terms &amp; Conditions
                   </Link>
@@ -100,13 +100,13 @@ export default function PrivacyPolicyPage() {
 
             {/* Legal Clauses */}
             <div className="lg:col-span-8">
-              <div className="space-y-8 rounded-2xl border border-[#dce3ee] bg-white p-6 sm:p-10">
+              <div className="space-y-8 rounded-2xl border border-[#DFE4E8] bg-white p-6 sm:p-10">
                 {POLICY_SECTIONS.map((sec) => (
                   <article key={sec.id} id={sec.id} className="scroll-mt-28">
-                    <h2 className="text-xl font-bold text-[#091526] sm:text-2xl">
+                    <h2 className="text-xl font-bold text-[#101D30] sm:text-2xl">
                       {sec.title}
                     </h2>
-                    <div className="mt-3 space-y-3 text-sm leading-relaxed text-[#3c4d66] sm:text-base">
+                    <div className="mt-3 space-y-3 text-sm leading-relaxed text-[#526174] sm:text-base">
                       {sec.paragraphs.map((p) => (
                         <p key={p}>{p}</p>
                       ))}

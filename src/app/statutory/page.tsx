@@ -35,20 +35,20 @@ export default function StatutoryPage() {
       />
 
       <section className="bg-white py-16 sm:py-20">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-[1320px] px-4 sm:px-6 lg:px-8">
           <div className="grid gap-10 lg:grid-cols-12">
             <div className="lg:col-span-7">
-              <h2 className="text-3xl font-bold tracking-tight text-[#091526] sm:text-4xl">
+              <h2 className="text-3xl font-bold tracking-tight text-[#101D30] sm:text-4xl">
                 Harmonized Statutory Surveys &amp; Audits
               </h2>
-              <p className="mt-4 text-base leading-relaxed text-[#3c4d66]">
+              <p className="mt-4 text-base leading-relaxed text-[#526174]">
                 Statutory certification verifies that vessels comply with
                 binding international conventions adopted by the International
                 Maritime Organization (IMO) and the International Labour
                 Organization (ILO), alongside applicable Flag Administration
                 regulations.
               </p>
-              <p className="mt-4 text-base leading-relaxed text-[#3c4d66]">
+              <p className="mt-4 text-base leading-relaxed text-[#526174]">
                 NavSafe conducts statutory surveys under the Harmonized System
                 of Survey and Certification (HSSC), aligning Class and Statutory
                 anniversary cycles to minimize port-stay delays while maintaining
@@ -56,17 +56,17 @@ export default function StatutoryPage() {
               </p>
             </div>
 
-            <div className="rounded-xl border border-[#dce3ee] bg-[#f6f8fb] p-6 lg:col-span-5">
-              <h3 className="text-sm font-bold uppercase tracking-wider text-[#091526]">
+            <div className="rounded-xl border border-[#DFE4E8] bg-[#F8F9FA] p-6 lg:col-span-5">
+              <h3 className="text-sm font-bold uppercase tracking-wider text-[#101D30]">
                 Statutory Plan Appraisals
               </h3>
               <ul className="mt-4 space-y-2.5">
                 {PLAN_APPRAISALS.map((item) => (
                   <li
                     key={item}
-                    className="flex items-start gap-2.5 text-sm leading-relaxed text-[#3c4d66]"
+                    className="flex items-start gap-2.5 text-sm leading-relaxed text-[#526174]"
                   >
-                    <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#0e7c6b]" />
+                    <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#0D4D56]" />
                     <span>{item}</span>
                   </li>
                 ))}
@@ -76,9 +76,9 @@ export default function StatutoryPage() {
         </div>
       </section>
 
-      <section className="border-t border-[#dce3ee] bg-[#f6f8fb] py-16 sm:py-20">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <h2 className="text-3xl font-bold tracking-tight text-[#091526]">
+      <section className="border-t border-[#DFE4E8] bg-[#F8F9FA] py-16 sm:py-20">
+        <div className="mx-auto max-w-[1320px] px-4 sm:px-6 lg:px-8">
+          <h2 className="text-3xl font-bold tracking-tight text-[#101D30]">
             Statutory Instruments Covered
           </h2>
 
@@ -86,27 +86,27 @@ export default function StatutoryPage() {
             {STATUTORY_CONVENTIONS.map((conv) => (
               <div
                 key={conv.code}
-                className="rounded-xl border border-[#dce3ee] bg-white p-6"
+                className="rounded-xl border border-[#DFE4E8] bg-white p-6"
               >
-                <span className="inline-block rounded bg-[#091526] px-2.5 py-1 font-mono text-[11px] font-semibold text-[#e2c26b]">
+                <span className="inline-block rounded bg-[#101D30] px-2.5 py-1 font-mono text-[11px] font-semibold text-[#F2C46D]">
                   {conv.code}
                 </span>
-                <h3 className="mt-4 text-lg font-bold text-[#091526]">
+                <h3 className="mt-4 text-lg font-bold text-[#101D30]">
                   {conv.title}
                 </h3>
-                <p className="mt-2 text-xs leading-relaxed text-[#3c4d66]">
+                <p className="mt-2 text-xs leading-relaxed text-[#526174]">
                   {conv.scope}
                 </p>
               </div>
             ))}
           </div>
 
-          <div className="mt-12 flex flex-col items-start justify-between gap-6 rounded-2xl border border-[#dce3ee] bg-white p-8 md:flex-row md:items-center">
+          <div className="mt-12 flex flex-col items-start justify-between gap-6 rounded-2xl border border-[#DFE4E8] bg-white p-8 md:flex-row md:items-center">
             <div className="max-w-2xl">
-              <h3 className="text-xl font-bold text-[#091526] sm:text-2xl">
+              <h3 className="text-xl font-bold text-[#101D30] sm:text-2xl">
                 Verify Certificate Validity or Schedule an Audit
               </h3>
-              <p className="mt-1 text-sm text-[#3c4d66]">
+              <p className="mt-1 text-sm text-[#526174]">
                 Check issued certificates in our public verification portal or
                 coordinate an ISM, ISPS, or MLC inspection with our Mumbai HQ.
               </p>
@@ -114,13 +114,13 @@ export default function StatutoryPage() {
             <div className="flex flex-wrap gap-3">
               <Link
                 href="/verification"
-                className="inline-flex items-center gap-2 rounded-md border border-[#dce3ee] bg-[#f6f8fb] px-5 py-3 text-sm font-semibold text-[#091526] hover:border-[#091526]"
+                className="inline-flex items-center gap-2 rounded-md border border-[#DFE4E8] bg-[#F8F9FA] px-5 py-3 text-sm font-semibold text-[#101D30] hover:border-[#101D30]"
               >
                 <span>Open Verification</span>
               </Link>
               <Link
                 href="/contact"
-                className="inline-flex items-center gap-2 rounded-md bg-[#0e7c6b] px-6 py-3 text-sm font-semibold text-white hover:bg-[#149e88]"
+                className="inline-flex items-center gap-2 rounded-md bg-[#0D4D56] px-6 py-3 text-sm font-semibold text-white hover:bg-[#083B43]"
               >
                 <span>Request Audit</span>
                 <ArrowUpRight className="h-4 w-4" />

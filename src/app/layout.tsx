@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
-import "@fontsource-variable/plus-jakarta-sans";
+import "@fontsource-variable/manrope";
+import "@fontsource-variable/inter";
 import "@fontsource-variable/jetbrains-mono";
 import "@fontsource/cormorant-garamond/500.css";
 import "@fontsource/cormorant-garamond/600.css";
@@ -20,7 +21,7 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="en" className="h-full">
-      <body className="flex min-h-full flex-col bg-[#f6f8fb] text-[#091526]">
+      <body className="flex min-h-full flex-col bg-[#F8F9FA] text-[#101D30]">
         <SiteHeader />
         <main className="flex-1">{children}</main>
         <SiteFooter />

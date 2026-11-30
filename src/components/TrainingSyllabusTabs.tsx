@@ -22,13 +22,13 @@ export function TrainingSyllabusTabs() {
               onClick={() => setSelectedId(course.id)}
               className={`rounded-xl border p-5 text-left transition-all ${
                 active
-                  ? "border-[#1b4d89] bg-[#0f2138] text-white shadow-sm"
-                  : "border-[#cfd9e6] bg-white text-[#0f2138] hover:border-[#1b4d89]"
+                  ? "border-[#0D4D56] bg-[#101D30] text-white shadow-sm"
+                  : "border-[#cfd9e6] bg-white text-[#101D30] hover:border-[#0D4D56]"
               }`}
             >
               <div
                 className={`font-mono text-[11px] font-semibold ${
-                  active ? "text-[#93c5fd]" : "text-[#1b4d89]"
+                  active ? "text-[#F2C46D]" : "text-[#0D4D56]"
                 }`}
               >
                 {course.duration}
@@ -42,22 +42,22 @@ export function TrainingSyllabusTabs() {
       </div>
 
       <div className="overflow-hidden rounded-xl border border-[#cfd9e6] bg-white shadow-xs">
-        <div className="border-b border-[#e9eff6] bg-[#f3f6fa] px-6 py-6 sm:px-8">
+        <div className="border-b border-[#e9eff6] bg-[#F8F9FA] px-6 py-6 sm:px-8">
           <div className="flex flex-wrap items-center justify-between gap-4">
             <div>
-              <div className="inline-flex items-center gap-2 font-mono text-xs font-semibold uppercase tracking-wider text-[#1b4d89]">
-                <CalendarClock className="h-4 w-4 text-[#1b4d89]" />
+              <div className="inline-flex items-center gap-2 font-mono text-xs font-semibold uppercase tracking-wider text-[#0D4D56]">
+                <CalendarClock className="h-4 w-4 text-[#0D4D56]" />
                 <span>
                   {activeCourse.duration} · {activeCourse.format}
                 </span>
               </div>
-              <h3 className="mt-2 text-2xl font-bold text-[#0f2138]">
+              <h3 className="mt-2 text-2xl font-bold text-[#101D30]">
                 {activeCourse.title}
               </h3>
             </div>
             <Link
               href="/contact"
-              className="inline-flex items-center gap-2 rounded-md bg-[#1b4d89] px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-[#2563a6]"
+              className="inline-flex items-center gap-2 rounded-md bg-[#0D4D56] px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-[#083B43]"
             >
               <span>Inquire / Register Seats</span>
               <ArrowUpRight className="h-4 w-4" />
@@ -70,8 +70,8 @@ export function TrainingSyllabusTabs() {
 
         <div className="grid gap-8 p-6 sm:p-8 lg:grid-cols-2">
           <div>
-            <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#0f2138]">
-              <BookOpen className="h-4 w-4 text-[#1b4d89]" />
+            <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#101D30]">
+              <BookOpen className="h-4 w-4 text-[#0D4D56]" />
               <span>Course Objectives</span>
             </div>
             <ul className="mt-4 space-y-3">
@@ -80,25 +80,25 @@ export function TrainingSyllabusTabs() {
                   key={obj}
                   className="flex items-start gap-2.5 text-sm leading-relaxed text-[#3b4f69]"
                 >
-                  <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#1b4d89]" />
+                  <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#0D4D56]" />
                   <span>{obj}</span>
                 </li>
               ))}
             </ul>
           </div>
 
-          <div className="rounded-xl border border-[#cfd9e6] bg-[#f3f6fa] p-6">
-            <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#0f2138]">
-              <Users className="h-4 w-4 text-[#1b4d89]" />
+          <div className="rounded-xl border border-[#cfd9e6] bg-[#F8F9FA] p-6">
+            <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#101D30]">
+              <Users className="h-4 w-4 text-[#0D4D56]" />
               <span>Target Audience</span>
             </div>
             <ul className="mt-4 space-y-3">
               {activeCourse.audience.map((person) => (
                 <li
                   key={person}
-                  className="flex items-start gap-2.5 text-sm font-medium text-[#0f2138]"
+                  className="flex items-start gap-2.5 text-sm font-medium text-[#101D30]"
                 >
-                  <span className="mt-1.5 h-2 w-2 shrink-0 rounded-full bg-[#1b4d89]" />
+                  <span className="mt-1.5 h-2 w-2 shrink-0 rounded-full bg-[#0D4D56]" />
                   <span>{person}</span>
                 </li>
               ))}

@@ -14,7 +14,8 @@ export const BRAND = {
   name: "NavSafe Classification & Survey",
   shortName: "NAVSAFE",
   tagline: "Independent Ship Classification, Statutory Survey & Marine Technical Authority",
-  shortLocation: "India · Maritime Classification & Survey",
+  hqAddress: "13 London Wall, London 5PD, UK",
+  shortLocation: "13 London Wall, London 5PD, UK",
   email: "info@navsafeclass.com",
   copyrightYear: 2026,
 };
@@ -64,15 +65,15 @@ export const LEGAL_NAV = [
 
 export const HERO_SLIDES = [
   {
-    id: "ocean-class",
-    eyebrow: "Independent Maritime Classification Society",
-    title: "Technical Rigor Across Every Indian & International Voyage.",
+    id: "statutory-compliance",
+    eyebrow: "Statutory Audits & Component Approval",
+    title: "Delegated Statutory & Flag State Compliance Without Compromise.",
     subtitle:
-      "Headquartered in Mumbai, NavSafe Classification & Survey establishes and verifies hull, machinery, and statutory safety standards throughout a vessel's operational life.",
+      "Comprehensive convention certification, ISM and ISPS management system audits, and marine component approvals anchored from London across international and coastal ports.",
     image: "/images/hero-vessel-ocean.jpg",
-    imageAlt: "Deep-sea cargo vessel underway verified under NavSafe class rules",
-    primaryCta: { label: "About NavSafe", href: "/about" },
-    secondaryCta: { label: "Verify Certificate", href: "/verification" },
+    imageAlt: "Deep-sea container vessel underway verified under NavSafe statutory standards",
+    primaryCta: { label: "Our Statutory Services", href: "/statutory" },
+    secondaryCta: { label: "View All Services", href: "/services" },
   },
   {
     id: "drydock-survey",
@@ -86,15 +87,42 @@ export const HERO_SLIDES = [
     secondaryCta: { label: "Request Survey", href: "/contact" },
   },
   {
-    id: "statutory-compliance",
-    eyebrow: "Statutory Audits & Component Approval",
-    title: "Delegated Statutory & Flag State Compliance Without Compromise.",
+    id: "ocean-class",
+    eyebrow: "Independent Maritime Classification Society",
+    title: "Technical Rigor Across Every Global & Coastal Voyage.",
     subtitle:
-      "Comprehensive convention certification, ISM and ISPS management system audits, and marine component approvals across India's major and minor ports.",
+      "Headquartered at 13 London Wall, London 5PD, UK, NavSafe Classification & Survey establishes and verifies hull, machinery, and statutory safety standards throughout vessel life.",
     image: "/images/hero-vessel-ocean.jpg",
-    imageAlt: "Commercial fleet operating in compliance with maritime safety conventions",
-    primaryCta: { label: "Statutory Services", href: "/statutory" },
-    secondaryCta: { label: "All Services", href: "/services" },
+    imageAlt: "Commercial fleet operating under NavSafe classification rules",
+    primaryCta: { label: "Verify Certificate", href: "/verification" },
+    secondaryCta: { label: "About NavSafe", href: "/about" },
+  },
+];
+
+export const HERO_ASSURANCE_CARDS = [
+  {
+    id: "statutory",
+    title: "Statutory Compliance",
+    summary: "Regulatory audits and delegated statutory services.",
+    href: "/statutory",
+  },
+  {
+    id: "convention",
+    title: "Convention Certification",
+    summary: "Full-scope certification under applicable IMO conventions.",
+    href: "/classification",
+  },
+  {
+    id: "component",
+    title: "Component Approval",
+    summary: "Evaluation and approval of marine components and systems.",
+    href: "/certification-of-components",
+  },
+  {
+    id: "coverage",
+    title: "Global & Port Coverage",
+    summary: "Headquartered at 13 London Wall, London 5PD, UK with coastal port support.",
+    href: "/contact",
   },
 ];
 
@@ -103,7 +131,7 @@ export const CORE_PILLARS = [
     id: "safety",
     title: "Safety is Our Priority",
     summary:
-      "Every hull rule, machinery inspection, and statutory audit is structured to protect crew, vessels, cargo, and coastal waters.",
+      "Every hull rule, machinery inspection, and statutory audit is structured to protect crew, vessels, cargo, and navigable waters.",
     href: "/classification",
   },
   {
@@ -115,9 +143,9 @@ export const CORE_PILLARS = [
   },
   {
     id: "network",
-    title: "Pan-India Port Presence",
+    title: "London HQ & Port Stations",
     summary:
-      "Coordinated marine surveyors stationed across Mumbai, Kandla, Chennai, Kochi, and Visakhapatnam provide timely attendance at berth or dry dock.",
+      "Headquartered at 13 London Wall, London 5PD, UK with coordinated marine survey desks supporting vessel attendance at berth or dry dock.",
     href: "/contact",
   },
 ];
@@ -443,17 +471,26 @@ export interface RegionalDesk {
 
 export const REGIONAL_DESKS: RegionalDesk[] = [
   {
+    id: "london",
+    region: "Global Headquarters (United Kingdom)",
+    city: "London",
+    role: "13 London Wall, London 5PD, UK · Central Governance & Statutory Desk",
+    email: "info@navsafeclass.com",
+    timezone: "GMT / BST (UTC+0)",
+    coordinates: "13 London Wall, London 5PD, UK",
+  },
+  {
     id: "mumbai",
-    region: "West Coast Desk (Maharashtra)",
+    region: "West Coast Port Desk",
     city: "Mumbai",
-    role: "Central Plan Appraisal & Survey Coordination Desk",
+    role: "Plan Appraisal & West Coast Survey Coordination",
     email: "info@navsafeclass.com",
     timezone: "IST (UTC+5:30)",
     coordinates: "18.9369° N, 72.8404° E",
   },
   {
     id: "kandla",
-    region: "Gujarat West Coast (Kandla & Mundra)",
+    region: "Kandla & Mundra Survey Station",
     city: "Kandla",
     role: "Tanker, Bulk Terminal & Dry-Dock Survey Station",
     email: "info@navsafeclass.com",
@@ -462,7 +499,7 @@ export const REGIONAL_DESKS: RegionalDesk[] = [
   },
   {
     id: "chennai",
-    region: "Tamil Nadu East Coast",
+    region: "East Coast Port Desk",
     city: "Chennai",
     role: "Port Survey, Statutory Audit & Container Desk",
     email: "info@navsafeclass.com",
@@ -471,7 +508,7 @@ export const REGIONAL_DESKS: RegionalDesk[] = [
   },
   {
     id: "kochi",
-    region: "Kerala Southern Coast",
+    region: "Southern Coast Station",
     city: "Kochi",
     role: "Shipyard Newbuilding, Dry-Dock & Offshore Survey Station",
     email: "info@navsafeclass.com",
@@ -480,9 +517,9 @@ export const REGIONAL_DESKS: RegionalDesk[] = [
   },
   {
     id: "visakhapatnam",
-    region: "Andhra Pradesh Coast",
+    region: "Bay of Bengal Station",
     city: "Visakhapatnam",
-    role: "Bay of Bengal Shipyard & Component Certification Desk",
+    role: "Shipyard & Component Certification Desk",
     email: "info@navsafeclass.com",
     timezone: "IST (UTC+5:30)",
     coordinates: "17.6868° N, 83.2837° E",

@@ -19,7 +19,7 @@ export default function VerificationPage() {
         breadcrumbs={[{ label: "Home", href: "/" }, { label: "Verification" }]}
       />
 
-      <section className="bg-[#f3f6fa] py-12 sm:py-16 print:bg-white print:py-0">
+      <section className="bg-[#F8F9FA] py-12 sm:py-16 print:bg-white print:py-0">
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 print:max-w-none print:px-0">
           <Suspense
             fallback={

@@ -25,11 +25,11 @@ export function QuickVerifyBar() {
   };
 
   return (
-    <div className="rounded-xl border border-[#1e497a] bg-[#0f2744] p-6 text-white sm:p-8 lg:p-10">
+    <div className="rounded-xl border border-[#0D4D56]/60 bg-[#062B40] p-6 text-white shadow-md sm:p-8 lg:p-10">
       <div className="grid items-center gap-8 lg:grid-cols-12">
         <div className="lg:col-span-6">
-          <div className="inline-flex items-center gap-2 font-mono text-xs font-semibold uppercase tracking-[0.14em] text-[#93c5fd]">
-            <ShieldCheck className="h-4 w-4 text-[#2563a6]" />
+          <div className="inline-flex items-center gap-2 font-mono text-xs font-semibold uppercase tracking-[0.14em] text-[#F2C46D]">
+            <ShieldCheck className="h-4 w-4 text-[#F2C46D]" />
             <span>Certificate Verification</span>
           </div>
           <h2 className="mt-2 text-2xl font-bold tracking-tight text-white sm:text-3xl">
@@ -59,19 +59,19 @@ export function QuickVerifyBar() {
                 }}
                 placeholder="Enter Certificate No., IMO No., or Vessel Name..."
                 aria-label="Certificate Number, IMO Number, or Vessel Name"
-                className="w-full rounded-md border border-white/20 bg-[#16365d] py-3 pl-10 pr-4 font-mono text-sm text-white placeholder:text-slate-400 focus:border-[#2563a6] focus:outline-none"
+                className="w-full rounded-[6px] border border-white/20 bg-[#032233] py-3 pl-10 pr-4 font-mono text-sm text-white placeholder:text-slate-400 focus:border-[#F2C46D] focus:outline-none"
               />
             </div>
             <button
               type="submit"
-              className="inline-flex items-center justify-center gap-2 rounded-md bg-[#1b4d89] px-5 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#2563a6]"
+              className="inline-flex items-center justify-center gap-2 rounded-[6px] bg-[#F2C46D] px-5 py-3 text-sm font-bold text-[#101D30] transition-colors hover:bg-[#E4AF4D]"
             >
               <span>Verify Record</span>
               <ArrowRight className="h-4 w-4" />
             </button>
           </form>
           {error && (
-            <p className="mt-2 text-xs font-medium text-amber-300">{error}</p>
+            <p className="mt-2 text-xs font-medium text-[#F2C46D]">{error}</p>
           )}
         </div>
       </div>

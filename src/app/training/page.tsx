@@ -24,9 +24,9 @@ export default function TrainingPage() {
       />
 
       <section className="bg-white py-16 sm:py-20">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-[1320px] px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl">
-            <h2 className="text-3xl font-bold tracking-tight text-[#0f2138] sm:text-4xl">
+            <h2 className="text-3xl font-bold tracking-tight text-[#101D30] sm:text-4xl">
               Auditing Maritime Safety Management Systems
             </h2>
             <p className="mt-4 text-base leading-relaxed text-[#3b4f69]">
@@ -43,10 +43,10 @@ export default function TrainingPage() {
         </div>
       </section>
 
-      <section className="border-t border-[#cfd9e6] bg-[#f3f6fa] py-16 sm:py-20">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <section className="border-t border-[#cfd9e6] bg-[#F8F9FA] py-16 sm:py-20">
+        <div className="mx-auto max-w-[1320px] px-4 sm:px-6 lg:px-8">
           <div className="mb-8 max-w-3xl">
-            <h2 className="text-3xl font-bold tracking-tight text-[#0f2138]">
+            <h2 className="text-3xl font-bold tracking-tight text-[#101D30]">
               SMS, ISM &amp; ISPS Programs
             </h2>
             <p className="mt-2 text-sm text-[#3b4f69] sm:text-base">
