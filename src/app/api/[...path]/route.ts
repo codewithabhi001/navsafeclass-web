@@ -15,7 +15,7 @@ async function proxyRequest(
   const contentType = req.headers.get("content-type");
   if (contentType) forwardHeaders.set("content-type", contentType);
 
-  const xff = req.headers.get("x-forwarded-for");
+  const xff = req.headers.get("x-forwarded-for") || req.headers.get("x-real-ip");
   if (xff) forwardHeaders.set("x-forwarded-for", xff);
 
   const hasBody = !["GET", "HEAD"].includes(req.method);
@@ -35,13 +35,15 @@ async function proxyRequest(
         statusCode: 503,
         message: "Registry backend service is temporarily unavailable.",
       },
-      { status: 503 }
+      { status: 503, headers: { "cache-control": "no-store" } }
     );
   }
 
   const resHeaders = new Headers();
   const upstreamType = upstream.headers.get("content-type");
   if (upstreamType) resHeaders.set("content-type", upstreamType);
+  resHeaders.set("cache-control", "no-store, no-cache, must-revalidate, private");
+  resHeaders.set("pragma", "no-cache");
 
   const payload = await upstream.arrayBuffer();
   return new NextResponse(payload, {
