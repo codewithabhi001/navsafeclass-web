@@ -1,26 +1,74 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --surface-paper: #f6f8fb;
+  --surface-elevated: #ffffff;
+  --surface-muted: #edf1f7;
+  --ink-primary: #091526;
+  --ink-secondary: #3c4d66;
+  --ink-muted: #667790;
+  --navy-deep: #071222;
+  --navy-mid: #0d1f3a;
+  --navy-slate: #162e52;
+  --accent-teal: #0e7c6b;
+  --accent-teal-bright: #149e88;
+  --accent-brass: #c59b38;
+  --accent-brass-soft: #e2c26b;
+  --line-hairline: #dce3ee;
+  --line-dark: rgba(255, 255, 255, 0.12);
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-background: var(--surface-paper);
+  --color-foreground: var(--ink-primary);
+  --color-navy-deep: var(--navy-deep);
+  --color-navy-mid: var(--navy-mid);
+  --color-navy-slate: var(--navy-slate);
+  --color-teal: var(--accent-teal);
+  --color-teal-bright: var(--accent-teal-bright);
+  --color-brass: var(--accent-brass);
+  --color-brass-soft: var(--accent-brass-soft);
+  --color-hairline: var(--line-hairline);
+  --font-sans: "Plus Jakarta Sans Variable", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-mono: "JetBrains Mono Variable", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--surface-paper);
+  color: var(--ink-primary);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.bg-naval-grid {
+  background-image:
+    linear-gradient(to right, rgba(9, 21, 38, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(9, 21, 38, 0.04) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+.bg-naval-grid-dark {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 12mm;
+  }
+  body {
+    background: #ffffff !important;
+    color: #091526 !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
 }
