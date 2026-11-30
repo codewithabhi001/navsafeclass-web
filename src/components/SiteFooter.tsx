@@ -12,8 +12,24 @@ export function SiteFooter() {
   };
 
   return (
-    <footer className="border-t-2 border-[#B88628] bg-[#062B40] text-slate-300 print:hidden">
-      <div className="mx-auto max-w-[1320px] px-4 py-14 sm:px-6 lg:px-8 lg:py-16">
+    <footer className="relative bg-[#062B40] text-slate-300 print:hidden">
+      {/* Subtle Curved Transition Lip */}
+      <svg
+        viewBox="0 0 1440 36"
+        preserveAspectRatio="none"
+        aria-hidden="true"
+        className="pointer-events-none block h-6 w-full bg-[#F8F9FA] sm:h-8"
+      >
+        <path d="M0,30 Q720,0 1440,30 L1440,36 L0,36 Z" fill="#062B40" />
+        <path
+          d="M0,30 Q720,0 1440,30"
+          fill="none"
+          stroke="#B88628"
+          strokeWidth="2.2"
+        />
+      </svg>
+
+      <div className="mx-auto max-w-[1320px] px-4 py-12 sm:px-6 lg:px-8 lg:py-14">
         <div className="grid gap-10 lg:grid-cols-12">
           {/* Society Identity & UK HQ */}
           <div className="lg:col-span-5">
@@ -129,7 +145,7 @@ export function SiteFooter() {
           </div>
         </div>
 
-        <div className="mt-12 flex flex-col items-start justify-between gap-4 border-t border-white/10 pt-8 text-xs text-slate-400 sm:flex-row sm:items-center">
+        <div className="mt-10 flex flex-col items-start justify-between gap-4 border-t border-white/10 pt-7 text-xs text-slate-400 sm:flex-row sm:items-center">
           <p>
             &copy; {BRAND.copyrightYear} {BRAND.name}. {BRAND.hqAddress}.
           </p>

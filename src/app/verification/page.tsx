@@ -23,7 +23,7 @@ export default function VerificationPage() {
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 print:max-w-none print:px-0">
           <Suspense
             fallback={
-              <div className="rounded-xl border border-[#cfd9e6] bg-white p-8 font-mono text-sm text-[#5c708a]">
+              <div className="rounded-2xl border border-[#DFE4E8] bg-white p-8 font-mono text-sm text-[#526174]">
                 Loading NavSafe Verification Portal...
               </div>
             }

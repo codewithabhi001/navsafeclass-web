@@ -34,7 +34,7 @@ export default function ClassificationPage() {
                 Engineering Rules Built on Risk Assessment
               </h2>
 
-              <div className="mt-6 grid gap-6 text-sm leading-relaxed text-[#3b4f69] sm:grid-cols-2 sm:text-base">
+              <div className="mt-6 grid gap-6 text-sm leading-relaxed text-[#526174] sm:grid-cols-2 sm:text-base">
                 <p>
                   Ship classification combines published technical rules for
                   hull strength and essential machinery with continuous physical
@@ -52,7 +52,7 @@ export default function ClassificationPage() {
             </div>
 
             <div className="lg:col-span-5">
-              <div className="relative aspect-[16/10] overflow-hidden rounded-xl border border-[#cfd9e6]">
+              <div className="relative aspect-[16/10] overflow-hidden rounded-2xl border border-[#DFE4E8]">
                 <Image
                   src="/images/hero-vessel-ocean.jpg"
                   alt="Classified ocean container vessel underway"
@@ -64,7 +64,7 @@ export default function ClassificationPage() {
             </div>
           </div>
 
-          <div className="mt-16 rounded-xl border border-[#cfd9e6] bg-[#F8F9FA] p-6 sm:p-10">
+          <div className="mt-16 rounded-2xl border border-[#DFE4E8] bg-[#F8F9FA] p-6 sm:p-10">
             <h2 className="text-2xl font-bold text-[#101D30] sm:text-3xl">
               The 5-Stage Classification Process
             </h2>
@@ -73,7 +73,7 @@ export default function ClassificationPage() {
               {CLASSIFICATION_STAGES.map((stage) => (
                 <div
                   key={stage.step}
-                  className="flex flex-col rounded-xl border border-[#cfd9e6] bg-white p-5"
+                  className="flex flex-col rounded-2xl border border-[#DFE4E8] bg-white p-5"
                 >
                   <span className="font-mono text-xs font-bold text-[#0D4D56]">
                     {stage.step}
@@ -81,7 +81,7 @@ export default function ClassificationPage() {
                   <h3 className="mt-2 text-base font-bold text-[#101D30]">
                     {stage.title}
                   </h3>
-                  <p className="mt-2 text-xs leading-relaxed text-[#3b4f69]">
+                  <p className="mt-2 text-xs leading-relaxed text-[#526174]">
                     {stage.description}
                   </p>
                 </div>
@@ -91,13 +91,13 @@ export default function ClassificationPage() {
         </div>
       </section>
 
-      <section className="border-t border-[#cfd9e6] bg-[#F8F9FA] py-16 sm:py-20">
+      <section className="border-t border-[#DFE4E8] bg-[#F8F9FA] py-16 sm:py-20">
         <div className="mx-auto max-w-[1320px] px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl">
             <h2 className="text-3xl font-bold tracking-tight text-[#101D30]">
               Variety of Class Surveys
             </h2>
-            <p className="mt-3 text-base text-[#3b4f69]">
+            <p className="mt-3 text-base text-[#526174]">
               Vessels undergo scheduled and occasional surveys to verify hull
               condition, watertight integrity, and machinery reliability.
             </p>
@@ -107,21 +107,21 @@ export default function ClassificationPage() {
             {SURVEY_CATEGORIES.map((category) => (
               <div
                 key={category.id}
-                className="flex flex-col justify-between rounded-xl border border-[#cfd9e6] bg-white p-7"
+                className="flex flex-col justify-between rounded-2xl border border-[#DFE4E8] bg-white p-7"
               >
                 <div>
                   <h3 className="text-2xl font-bold text-[#101D30]">
                     {category.title}
                   </h3>
-                  <p className="mt-2 text-sm leading-relaxed text-[#3b4f69]">
+                  <p className="mt-2 text-sm leading-relaxed text-[#526174]">
                     {category.summary}
                   </p>
 
-                  <ul className="mt-5 space-y-3 border-t border-[#e9eff6] pt-5">
+                  <ul className="mt-5 space-y-3 border-t border-[#F1F4F7] pt-5">
                     {category.details.map((detail) => (
                       <li
                         key={detail}
-                        className="flex items-start gap-2.5 text-sm leading-relaxed text-[#3b4f69]"
+                        className="flex items-start gap-2.5 text-sm leading-relaxed text-[#526174]"
                       >
                         <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#0D4D56]" />
                         <span>{detail}</span>
@@ -133,7 +133,7 @@ export default function ClassificationPage() {
             ))}
           </div>
 
-          <div className="mt-12 flex flex-col items-start justify-between gap-6 rounded-xl border border-[#0D4D56] bg-[#062B40] p-8 text-white md:flex-row md:items-center">
+          <div className="mt-12 flex flex-col items-start justify-between gap-6 rounded-2xl border border-[#0D4D56] bg-[#062B40] p-8 text-white md:flex-row md:items-center">
             <div className="max-w-2xl">
               <h3 className="text-xl font-bold sm:text-2xl">
                 Classification is a continuous commitment to vessel seaworthiness

@@ -25,8 +25,26 @@ export function QuickVerifyBar() {
   };
 
   return (
-    <div className="rounded-xl border border-[#0D4D56]/60 bg-[#062B40] p-6 text-white shadow-md sm:p-8 lg:p-10">
-      <div className="grid items-center gap-8 lg:grid-cols-12">
+    <div className="relative overflow-hidden rounded-2xl border border-[#0D4D56]/60 bg-[#062B40] p-6 text-white shadow-lg shadow-[#032233]/12 sm:p-8 lg:p-10">
+      {/* Subtle Curved Corner Glow Motif */}
+      <svg
+        viewBox="0 0 400 200"
+        aria-hidden="true"
+        className="pointer-events-none absolute -bottom-10 -right-10 h-56 w-96 opacity-35"
+      >
+        <path
+          d="M0,180 Q180,40 400,20 L400,200 Z"
+          fill="#0D4D56"
+        />
+        <path
+          d="M20,185 Q190,55 400,32"
+          fill="none"
+          stroke="#F2C46D"
+          strokeWidth="2"
+        />
+      </svg>
+
+      <div className="relative z-10 grid items-center gap-8 lg:grid-cols-12">
         <div className="lg:col-span-6">
           <div className="inline-flex items-center gap-2 font-mono text-xs font-semibold uppercase tracking-[0.14em] text-[#F2C46D]">
             <ShieldCheck className="h-4 w-4 text-[#F2C46D]" />

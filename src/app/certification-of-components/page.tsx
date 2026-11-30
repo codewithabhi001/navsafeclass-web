@@ -40,7 +40,7 @@ export default function CertificationOfComponentsPage() {
             <h2 className="text-3xl font-bold tracking-tight text-[#101D30] sm:text-4xl">
               End-to-End Material &amp; Equipment Traceability
             </h2>
-            <p className="mt-4 text-base leading-relaxed text-[#3b4f69]">
+            <p className="mt-4 text-base leading-relaxed text-[#526174]">
               A vessel&apos;s structural integrity and operational reliability
               depend directly on the certified quality of its hull steel,
               welding consumables, propulsion machinery, and pressure systems.
@@ -51,7 +51,7 @@ export default function CertificationOfComponentsPage() {
             {INSPECTION_SERVICES.map((item) => (
               <li
                 key={item}
-                className="flex items-start gap-3 rounded-xl border border-[#cfd9e6] bg-[#F8F9FA] p-4 text-sm leading-relaxed text-[#101D30]"
+                className="flex items-start gap-3 rounded-2xl border border-[#DFE4E8] bg-[#F8F9FA] p-4 text-sm leading-relaxed text-[#101D30]"
               >
                 <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#0D4D56]" />
                 <span>{item}</span>
@@ -61,7 +61,7 @@ export default function CertificationOfComponentsPage() {
         </div>
       </section>
 
-      <section className="border-t border-[#cfd9e6] bg-[#F8F9FA] py-16 sm:py-20">
+      <section className="border-t border-[#DFE4E8] bg-[#F8F9FA] py-16 sm:py-20">
         <div className="mx-auto max-w-[1320px] px-4 sm:px-6 lg:px-8">
           <h2 className="text-3xl font-bold tracking-tight text-[#101D30]">
             Industrial &amp; Marine Component Scopes
@@ -71,22 +71,22 @@ export default function CertificationOfComponentsPage() {
             {COMPONENT_CERTIFICATION_PILLARS.map((pillar) => (
               <div
                 key={pillar.title}
-                className="flex flex-col justify-between rounded-xl border border-[#cfd9e6] bg-white p-6"
+                className="flex flex-col justify-between rounded-2xl border border-[#DFE4E8] bg-white p-6"
               >
                 <div>
                   <h3 className="text-xl font-bold text-[#101D30]">
                     {pillar.title}
                   </h3>
-                  <p className="mt-2.5 text-sm leading-relaxed text-[#3b4f69]">
+                  <p className="mt-2.5 text-sm leading-relaxed text-[#526174]">
                     {pillar.description}
                   </p>
                 </div>
 
-                <div className="mt-5 flex flex-wrap gap-1.5 border-t border-[#e9eff6] pt-4">
+                <div className="mt-5 flex flex-wrap gap-1.5 border-t border-[#F1F4F7] pt-4">
                   {pillar.standards.map((std) => (
                     <span
                       key={std}
-                      className="rounded border border-[#cfd9e6] bg-[#F8F9FA] px-2.5 py-1 font-mono text-[11px] font-medium text-[#101D30]"
+                      className="rounded border border-[#DFE4E8] bg-[#F8F9FA] px-2.5 py-1 font-mono text-[11px] font-medium text-[#101D30]"
                     >
                       {std}
                     </span>
@@ -96,7 +96,7 @@ export default function CertificationOfComponentsPage() {
             ))}
           </div>
 
-          <div className="mt-12 flex flex-col items-start justify-between gap-6 rounded-xl border border-[#0D4D56] bg-[#062B40] p-8 text-white md:flex-row md:items-center">
+          <div className="mt-12 flex flex-col items-start justify-between gap-6 rounded-2xl border border-[#0D4D56] bg-[#062B40] p-8 text-white md:flex-row md:items-center">
             <div className="max-w-2xl">
               <h3 className="text-xl font-bold sm:text-2xl">
                 Commission Vendor Surveillance or Works Approval

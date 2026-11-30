@@ -472,7 +472,7 @@ export function VerificationPortal() {
 
                   <div className="p-6 sm:p-8">
                     <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-                      <div className="rounded-xl border border-[#DFE4E8] bg-[#F8F9FA] p-4">
+                      <div className="rounded-2xl border border-[#DFE4E8] bg-[#F8F9FA] p-4">
                         <div className="text-xs font-medium text-[#526174]">
                           Vessel Name
                         </div>
@@ -481,7 +481,7 @@ export function VerificationPortal() {
                         </div>
                       </div>
 
-                      <div className="rounded-xl border border-[#DFE4E8] bg-[#F8F9FA] p-4">
+                      <div className="rounded-2xl border border-[#DFE4E8] bg-[#F8F9FA] p-4">
                         <div className="text-xs font-medium text-[#526174]">
                           IMO Number
                         </div>
@@ -490,7 +490,7 @@ export function VerificationPortal() {
                         </div>
                       </div>
 
-                      <div className="rounded-xl border border-[#DFE4E8] bg-[#F8F9FA] p-4">
+                      <div className="rounded-2xl border border-[#DFE4E8] bg-[#F8F9FA] p-4">
                         <div className="text-xs font-medium text-[#526174]">
                           Certificate Number
                         </div>
@@ -499,7 +499,7 @@ export function VerificationPortal() {
                         </div>
                       </div>
 
-                      <div className="rounded-xl border border-[#DFE4E8] bg-[#F8F9FA] p-4">
+                      <div className="rounded-2xl border border-[#DFE4E8] bg-[#F8F9FA] p-4">
                         <div className="text-xs font-medium text-[#526174]">
                           Validity Period
                         </div>
@@ -585,7 +585,7 @@ export function VerificationPortal() {
                   </h3>
                   <p className="mt-1 text-sm text-[#526174]">
                     Please confirm the exact Certificate Number or IMO Number,
-                    or contact our Mumbai HQ Registry Desk to confirm recent
+                    or contact our London HQ Registry Desk to confirm recent
                     issuances.
                   </p>
                 </div>

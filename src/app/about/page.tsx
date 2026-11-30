@@ -30,7 +30,7 @@ const GOVERNANCE_CARDS = [
   {
     icon: <Award className="h-5 w-5 text-[#0D4D56]" />,
     title: "Verified Registry",
-    text: "Every Certificate of Class is traceable through our public QR verification portal backed by Mumbai HQ.",
+    text: "Every Certificate of Class is traceable through our public QR verification portal backed by London HQ.",
   },
 ];
 
@@ -71,7 +71,7 @@ export default function AboutPage() {
             {GOVERNANCE_CARDS.map((card) => (
               <div
                 key={card.title}
-                className="rounded-xl border border-[#DFE4E8] bg-[#F8F9FA] p-6"
+                className="rounded-2xl border border-[#DFE4E8] bg-[#F8F9FA] p-6"
               >
                 <div className="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-[#DFE4E8] bg-white">
                   {card.icon}
@@ -114,7 +114,7 @@ export default function AboutPage() {
               href="/contact"
               className="inline-flex items-center gap-2 rounded-md border border-[#DFE4E8] bg-white px-6 py-3 text-sm font-semibold text-[#101D30] transition-colors hover:border-[#101D30]"
             >
-              <span>Contact Mumbai HQ</span>
+              <span>Contact London HQ</span>
             </Link>
           </div>
         </div>

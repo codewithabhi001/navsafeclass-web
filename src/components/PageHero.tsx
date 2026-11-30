@@ -29,7 +29,7 @@ export function PageHero({
   return (
     <section
       className={`relative overflow-hidden bg-[#062B40] text-white print:hidden ${
-        compact ? "py-12 md:py-14" : "py-16 md:py-20"
+        compact ? "pb-16 pt-10 md:pb-20 md:pt-12" : "pb-20 pt-14 md:pb-24 md:pt-18"
       }`}
     >
       {image && (
@@ -38,21 +38,25 @@ export function PageHero({
             src={image}
             alt={imageAlt}
             fill
-            priority
-            className="object-cover object-center opacity-40"
+            preload
+            className="object-cover object-center opacity-45"
             sizes="100vw"
           />
           <div
-            className="absolute inset-0 bg-gradient-to-r from-[#062B40]/95 via-[#062B40]/85 to-[#062B40]/55"
+            className="absolute inset-0"
+            style={{
+              background:
+                "linear-gradient(108deg, #062B40 0%, rgba(6, 43, 64, 0.94) 52%, rgba(6, 43, 64, 0.55) 100%)",
+            }}
             aria-hidden="true"
           />
         </>
       )}
 
-      <div className="relative mx-auto max-w-[1320px] px-4 sm:px-6 lg:px-8">
+      <div className="relative z-10 mx-auto max-w-[1320px] px-4 sm:px-6 lg:px-8">
         <nav
           aria-label="Breadcrumb"
-          className="mb-4 flex flex-wrap items-center gap-1.5 text-xs font-medium text-slate-300"
+          className="mb-3.5 flex flex-wrap items-center gap-1.5 text-xs font-medium text-slate-300"
         >
           {breadcrumbs.map((item, idx) => (
             <span key={item.label} className="inline-flex items-center gap-1.5">
@@ -74,7 +78,7 @@ export function PageHero({
         <div className="max-w-3xl">
           {badge && (
             <div className="mb-2 flex items-center gap-2.5">
-              <span className="h-[2px] w-5 bg-[#F2C46D]" />
+              <span className="h-[2px] w-5 rounded-full bg-[#F2C46D]" />
               <p className="font-mono text-xs font-semibold uppercase tracking-[0.16em] text-[#F2C46D]">
                 {badge}
               </p>
@@ -83,16 +87,35 @@ export function PageHero({
           <h1 className="text-3xl font-bold tracking-tight text-white sm:text-4xl lg:text-[42px]">
             {title}
           </h1>
-          <p className="mt-3.5 max-w-2xl text-base leading-relaxed text-slate-200 sm:text-lg">
+          <p className="mt-3 max-w-2xl text-base leading-relaxed text-slate-200 sm:text-lg">
             {subtitle}
           </p>
         </div>
       </div>
 
-      <div
-        className="absolute inset-x-0 bottom-0 h-1 bg-[#B88628]"
+      {/* Matching Curved Bottom Contour */}
+      <svg
+        viewBox="0 0 1440 56"
+        preserveAspectRatio="none"
         aria-hidden="true"
-      />
+        className="pointer-events-none absolute inset-x-0 bottom-0 z-10 h-9 w-full sm:h-12"
+      >
+        <path
+          d="M0,10 Q380,52 720,46 T1440,14 L1440,56 L0,56 Z"
+          fill="#0D4D56"
+          fillOpacity="0.9"
+        />
+        <path
+          d="M0,28 Q380,54 720,48 T1440,24"
+          fill="none"
+          stroke="#F2C46D"
+          strokeWidth="2"
+        />
+        <path
+          d="M0,32 Q380,56 720,50 T1440,28 L1440,56 L0,56 Z"
+          fill="#F8F9FA"
+        />
+      </svg>
     </section>
   );
 }

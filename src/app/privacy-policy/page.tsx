@@ -67,7 +67,7 @@ export default function PrivacyPolicyPage() {
           <div className="grid gap-10 lg:grid-cols-12">
             {/* Sidebar Navigation */}
             <aside className="lg:col-span-4">
-              <div className="sticky top-28 rounded-xl border border-[#DFE4E8] bg-white p-6">
+              <div className="sticky top-28 rounded-2xl border border-[#DFE4E8] bg-white p-6">
                 <div className="font-mono text-xs font-semibold uppercase tracking-wider text-[#0D4D56]">
                   DOCUMENT OUTLINE
                 </div>

@@ -56,7 +56,7 @@ export default function StatutoryPage() {
               </p>
             </div>
 
-            <div className="rounded-xl border border-[#DFE4E8] bg-[#F8F9FA] p-6 lg:col-span-5">
+            <div className="rounded-2xl border border-[#DFE4E8] bg-[#F8F9FA] p-6 lg:col-span-5">
               <h3 className="text-sm font-bold uppercase tracking-wider text-[#101D30]">
                 Statutory Plan Appraisals
               </h3>
@@ -86,7 +86,7 @@ export default function StatutoryPage() {
             {STATUTORY_CONVENTIONS.map((conv) => (
               <div
                 key={conv.code}
-                className="rounded-xl border border-[#DFE4E8] bg-white p-6"
+                className="rounded-2xl border border-[#DFE4E8] bg-white p-6"
               >
                 <span className="inline-block rounded bg-[#101D30] px-2.5 py-1 font-mono text-[11px] font-semibold text-[#F2C46D]">
                   {conv.code}
@@ -108,7 +108,7 @@ export default function StatutoryPage() {
               </h3>
               <p className="mt-1 text-sm text-[#526174]">
                 Check issued certificates in our public verification portal or
-                coordinate an ISM, ISPS, or MLC inspection with our Mumbai HQ.
+                coordinate an ISM, ISPS, or MLC inspection with our London HQ.
               </p>
             </div>
             <div className="flex flex-wrap gap-3">

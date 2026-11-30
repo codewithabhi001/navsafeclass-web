@@ -145,7 +145,7 @@ export function ContactDeskForm() {
               ))}
             </div>
 
-            <div className="mt-5 rounded-xl border border-[#DFE4E8] bg-[#F8F9FA] p-5">
+            <div className="mt-5 rounded-2xl border border-[#DFE4E8] bg-[#F8F9FA] p-5">
               <div className="flex items-center justify-between">
                 <span className="font-mono text-[11px] font-semibold uppercase tracking-wider text-[#0D4D56]">
                   {activeDesk.region}
@@ -203,7 +203,7 @@ export function ContactDeskForm() {
             </div>
 
             {submittedRef ? (
-              <div className="my-6 rounded-xl border border-emerald-200 bg-emerald-50/70 p-6 sm:p-8">
+              <div className="my-6 rounded-2xl border border-emerald-200 bg-emerald-50/70 p-6 sm:p-8">
                 <div className="flex items-start gap-3">
                   <CheckCircle2 className="mt-0.5 h-6 w-6 shrink-0 text-[#0D4D56]" />
                   <div>

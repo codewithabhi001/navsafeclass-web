@@ -20,10 +20,10 @@ export function TrainingSyllabusTabs() {
               key={course.id}
               type="button"
               onClick={() => setSelectedId(course.id)}
-              className={`rounded-xl border p-5 text-left transition-all ${
+              className={`rounded-2xl border p-5 text-left transition-all ${
                 active
                   ? "border-[#0D4D56] bg-[#101D30] text-white shadow-sm"
-                  : "border-[#cfd9e6] bg-white text-[#101D30] hover:border-[#0D4D56]"
+                  : "border-[#DFE4E8] bg-white text-[#101D30] hover:border-[#0D4D56]"
               }`}
             >
               <div
@@ -41,8 +41,8 @@ export function TrainingSyllabusTabs() {
         })}
       </div>
 
-      <div className="overflow-hidden rounded-xl border border-[#cfd9e6] bg-white shadow-xs">
-        <div className="border-b border-[#e9eff6] bg-[#F8F9FA] px-6 py-6 sm:px-8">
+      <div className="overflow-hidden rounded-2xl border border-[#DFE4E8] bg-white shadow-xs">
+        <div className="border-b border-[#F1F4F7] bg-[#F8F9FA] px-6 py-6 sm:px-8">
           <div className="flex flex-wrap items-center justify-between gap-4">
             <div>
               <div className="inline-flex items-center gap-2 font-mono text-xs font-semibold uppercase tracking-wider text-[#0D4D56]">
@@ -63,7 +63,7 @@ export function TrainingSyllabusTabs() {
               <ArrowUpRight className="h-4 w-4" />
             </Link>
           </div>
-          <p className="mt-4 max-w-4xl text-sm leading-relaxed text-[#3b4f69] sm:text-base">
+          <p className="mt-4 max-w-4xl text-sm leading-relaxed text-[#526174] sm:text-base">
             {activeCourse.summary}
           </p>
         </div>
@@ -78,7 +78,7 @@ export function TrainingSyllabusTabs() {
               {activeCourse.objectives.map((obj) => (
                 <li
                   key={obj}
-                  className="flex items-start gap-2.5 text-sm leading-relaxed text-[#3b4f69]"
+                  className="flex items-start gap-2.5 text-sm leading-relaxed text-[#526174]"
                 >
                   <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#0D4D56]" />
                   <span>{obj}</span>
@@ -87,7 +87,7 @@ export function TrainingSyllabusTabs() {
             </ul>
           </div>
 
-          <div className="rounded-xl border border-[#cfd9e6] bg-[#F8F9FA] p-6">
+          <div className="rounded-2xl border border-[#DFE4E8] bg-[#F8F9FA] p-6">
             <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#101D30]">
               <Users className="h-4 w-4 text-[#0D4D56]" />
               <span>Target Audience</span>

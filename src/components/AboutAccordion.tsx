@@ -18,10 +18,10 @@ export function AboutAccordion() {
         return (
           <div
             key={item.id}
-            className={`overflow-hidden rounded-xl border transition-all ${
+            className={`overflow-hidden rounded-2xl border transition-all ${
               isOpen
                 ? "border-[#0D4D56] bg-white shadow-sm"
-                : "border-[#cfd9e6] bg-white hover:border-[#101D30]/40"
+                : "border-[#DFE4E8] bg-white hover:border-[#101D30]/40"
             }`}
           >
             <button
@@ -41,7 +41,7 @@ export function AboutAccordion() {
             </button>
 
             {isOpen && (
-              <div className="border-t border-[#e9eff6] bg-[#F8F9FA]/60 px-6 pb-6 pt-5">
+              <div className="border-t border-[#F1F4F7] bg-[#F8F9FA]/60 px-6 pb-6 pt-5">
                 <p className="text-sm font-medium leading-relaxed text-[#101D30] sm:text-base">
                   {item.lead}
                 </p>
@@ -49,7 +49,7 @@ export function AboutAccordion() {
                   {item.points.map((point) => (
                     <li
                       key={point}
-                      className="flex items-start gap-2.5 text-sm leading-relaxed text-[#3b4f69]"
+                      className="flex items-start gap-2.5 text-sm leading-relaxed text-[#526174]"
                     >
                       <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#0D4D56]" />
                       <span>{point}</span>

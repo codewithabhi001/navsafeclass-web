@@ -80,10 +80,10 @@ export function SiteHeader() {
 
   return (
     <header className="sticky top-0 z-50 w-full print:hidden">
-      {/* Top Maritime Office Utility Bar (#032233) */}
+      {/* Compact Maritime Utility Bar (#032233) */}
       <div className="border-b border-white/10 bg-[#032233] text-slate-200">
-        <div className="mx-auto flex max-w-[1320px] items-center justify-between px-4 py-2 text-xs sm:px-6 lg:px-8">
-          <div className="flex flex-wrap items-center gap-x-6 gap-y-1">
+        <div className="mx-auto flex max-w-[1320px] items-center justify-between px-4 py-1.5 text-xs sm:px-6 lg:px-8">
+          <div className="flex flex-wrap items-center gap-x-5 gap-y-1">
             <span className="inline-flex items-center gap-1.5 text-[11px] text-slate-200">
               <MapPin className="h-3.5 w-3.5 shrink-0 text-[#F2C46D]" />
               <span>{BRAND.hqAddress}</span>
@@ -119,9 +119,9 @@ export function SiteHeader() {
 
       {/* Main Sticky Navigation Bar */}
       <div className="border-b border-[#DFE4E8] bg-white/95 shadow-xs backdrop-blur-md">
-        <div className="mx-auto flex h-18 max-w-[1320px] items-center justify-between px-4 sm:px-6 lg:px-8">
+        <div className="mx-auto flex h-16 max-w-[1320px] items-center justify-between px-4 sm:px-6 lg:px-8">
           <Link href="/" aria-label="NavSafe Classification & Survey Home">
-            <NavSafeLogo variant="dark" />
+            <NavSafeLogo variant="dark" compact />
           </Link>
 
           <nav
@@ -143,9 +143,9 @@ export function SiteHeader() {
                       aria-expanded={servicesOpen}
                       aria-haspopup="true"
                       onClick={() => setServicesOpen((prev) => !prev)}
-                      className={`relative inline-flex items-center gap-1.5 px-3.5 py-2.5 text-sm font-semibold transition-colors ${
+                      className={`relative inline-flex items-center gap-1.5 px-3.5 py-2 text-sm font-semibold transition-colors ${
                         isServiceRoute
-                          ? "text-[#0D4D56] after:absolute after:inset-x-3 after:bottom-0.5 after:h-[2px] after:bg-[#B88628]"
+                          ? "text-[#0D4D56] after:absolute after:inset-x-3 after:bottom-0 after:h-[2px] after:bg-[#B88628]"
                           : "text-[#101D30] hover:text-[#0D4D56]"
                       }`}
                     >
@@ -159,7 +159,7 @@ export function SiteHeader() {
 
                     {servicesOpen && (
                       <div className="absolute left-0 top-full w-[340px] pt-2">
-                        <div className="overflow-hidden rounded-xl border border-[#DFE4E8] bg-white p-2 shadow-xl shadow-[#032233]/10">
+                        <div className="overflow-hidden rounded-2xl border border-[#DFE4E8] bg-white p-2 shadow-xl shadow-[#032233]/12">
                           <div className="grid gap-1">
                             {item.children.map((sub) => {
                               const active = pathname === sub.href;
@@ -168,7 +168,7 @@ export function SiteHeader() {
                                   key={sub.href}
                                   href={sub.href}
                                   onClick={() => setServicesOpen(false)}
-                                  className={`group flex items-start justify-between gap-3 rounded-lg p-3 transition-colors ${
+                                  className={`group flex items-start justify-between gap-3 rounded-2xl p-3 transition-colors ${
                                     active
                                       ? "bg-[#062B40] text-white"
                                       : "hover:bg-[#F8F9FA]"
@@ -213,9 +213,9 @@ export function SiteHeader() {
                 <Link
                   key={item.href}
                   href={item.href}
-                  className={`relative px-3.5 py-2.5 text-sm font-semibold transition-colors ${
+                  className={`relative px-3.5 py-2 text-sm font-semibold transition-colors ${
                     isActive
-                      ? "text-[#0D4D56] after:absolute after:inset-x-3 after:bottom-0.5 after:h-[2px] after:bg-[#B88628]"
+                      ? "text-[#0D4D56] after:absolute after:inset-x-3 after:bottom-0 after:h-[2px] after:bg-[#B88628]"
                       : "text-[#101D30] hover:text-[#0D4D56]"
                   }`}
                 >
@@ -255,7 +255,7 @@ export function SiteHeader() {
                   return (
                     <div
                       key={item.href}
-                      className="rounded-lg border border-[#DFE4E8] bg-[#F8F9FA] p-2"
+                      className="rounded-2xl border border-[#DFE4E8] bg-[#F8F9FA] p-2"
                     >
                       <button
                         type="button"
