@@ -37,6 +37,9 @@ interface LiveCertificate {
   verificationHash: string;
   qrTargetUrl: string;
   qrPngDataUrl: string;
+  isNew?: boolean;
+  templateCode?: string | null;
+  createdAt?: string;
 }
 
 const API_BASE_URL = "/api";
@@ -423,6 +426,14 @@ export function VerificationPortal() {
                             {isSuspended && <Ban className="h-3 w-3" />}
                             {record.effectiveStatus}
                           </span>
+                          {(record.isNew ||
+                            (record.createdAt &&
+                              Date.now() - new Date(record.createdAt).getTime() <=
+                                36 * 60 * 60 * 1000)) && (
+                            <span className="inline-flex items-center rounded-full border border-[#F2C46D]/60 bg-[#F2C46D]/20 px-2.5 py-0.5 font-mono text-[10px] font-bold uppercase tracking-wider text-[#F2C46D]">
+                              NEW · {record.issueDate}
+                            </span>
+                          )}
                         </div>
 
                         <h3 className="mt-3 text-2xl font-bold tracking-tight sm:text-3xl">
